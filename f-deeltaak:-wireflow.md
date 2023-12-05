@@ -21,4 +21,4 @@ Van de bovenstaande user story heb ik een wireflow van de interactie getekend.
 
 # testen
 
-Ik had moeite met waar ik de pijlen kon tekenen, omdat het allemaal om dezelfde button gaat. Ik heb een 2e jaarsstudent naar mijn wireflow laten kijken. Zij gaf mij advies dat ik met kleurtjes en een korte beschrijving mijn wireflow nog duidelijker kan maken.
+Ik had het idee dat ik nog iets miste in mijn wireflow, omdat het allemaal om dezelfde button gaat en het daardoor misschien ook wel vaag was. Ik heb een 2e jaarsstudent naar mijn wireflow laten kijken. Zij gaf mij advies dat ik met kleurtjes en een korte beschrijving mijn wireflow nog duidelijker kan maken.
