@@ -1,6 +1,4 @@
-Ik heb de uitleg van deze repository doorgenomen. Allereerst heb ik mijn wiki klaargezet voor het documenteren van mijn proces. Ook heb ik hieronder de definition of done genoteerd. Verder heb ik issues aangemaakt van de feedback van de vorige sprint review.
-
-
+Ik heb de uitleg van deze repository doorgenomen. De bedoeling van deze sprint is dat we ons focussen op de interactie binnen onze website. Allereerst heb ik mijn wiki klaargezet voor het documenteren van mijn proces. Ook heb ik de gedragscriteria doorgenomen en hieronder de definition of done genoteerd. Verder heb ik issues aangemaakt van de feedback van de vorige sprint review.
 
 definition of done:
 * Je hebt een interactie gecodeerd en het proces en eindresultaat gedocumenteerd in de Readme.
