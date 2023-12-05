@@ -15,7 +15,7 @@ Als < OBA-lid > wil ik < kunnen door klikken naar het volgende product > zodat <
 
 Van de bovenstaande user story heb ik een wireflow van de interactie getekend.
 
-<img width="250" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/9fdbb5f3-9877-4ace-b2b5-c724d9011c53">
+<img width="250" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/f0829cdf-2eef-41f2-9e87-d658bb8232b7">
 
 
 
