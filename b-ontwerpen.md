@@ -1,6 +1,6 @@
 Op advies van de docent heb ik dus een ander interactief element uitgekozen om aan te werken, namelijk een in- en uitklapbare navigatie bar. Hier heb ik een wireflow van getekend.
 
-<img width="650" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/672abcec-b6cd-4ab2-8da0-446124966cd3">
+<img width="750" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/672abcec-b6cd-4ab2-8da0-446124966cd3">
 
 
 
