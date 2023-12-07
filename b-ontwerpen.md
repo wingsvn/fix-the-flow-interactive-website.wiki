@@ -4,6 +4,6 @@ Op advies van de docent heb ik dus een ander interactief element uitgekozen om a
 
 
 
-Na het schetsen van de wireflow, heb ik een breakdown gemaakt van zowel de mobiele versie als de desktop versie.
+Na het schetsen van de wireflow, heb ik een breakdown gemaakt van zowel de mobiele versie als de desktop versie van de schets.
 
 <img width="527" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/05d6ce61-783b-4f04-87d9-07f4321c187f">
