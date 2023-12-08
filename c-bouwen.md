@@ -5,3 +5,5 @@ Hierna heb ik de aangeboden materie over Javascript gelezen.
 ￼￼
 <img width="250" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/9528ca09-0560-44dd-8716-5e9bb3a30d68"> 
 <img width="240" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/68928ba6-4422-4ec4-85cf-12787aeb6228">
+<img width="215" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/84c3cc07-c2f9-450e-93b5-ff4dc07248d3">
+
