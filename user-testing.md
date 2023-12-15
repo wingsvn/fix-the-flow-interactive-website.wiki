@@ -21,7 +21,7 @@ Voor een interactief element binnen mijn website heb ik een user test gedaan. Di
 scenario:
 > Je bent net ingelogd op het mijn OBA platform en bent terecht gekomen op de welkomstpagina. Je wilt graag een andere pagina bezoeken binnen de mijn OBA platform. Je klikt op menu voor een overzicht van links naar andere pagina's.
 
-* Hierop heb ik nogmaals feedback gekregen: namelijk een concreet voorbeeld toevoegen van een pagina die bezocht moet worden. 
+* Hierop heb ik nogmaals feedback gekregen: namelijk een concreet voorbeeld toevoegen van een pagina die bezocht moet worden. Ook is het niet nodig om in de scenario te vertellen waar opgekrikt moet worden.
 
 _**scenario**_
 
