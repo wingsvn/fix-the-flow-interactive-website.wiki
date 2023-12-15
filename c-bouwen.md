@@ -1,14 +1,23 @@
 Na het ontwerpen ben ik gaan bouwen. Ik ben begonnen met de header in html opzetten en deze vervolgens stylen. Hier in heb ik de OBA logo, een zoekfunctie en een foto van de user er in gezet. De zoekfunctie is op de mobiele versie ingeklapt tot alleen een icon. Door er op te hoveren, klapt deze open. 
-Na de header heb ik gewerkt aan de navigatie bar. Dit heb ik als volgt aangepakt: Ik heb eerst de ingeklapte navigatie bar gebouwd en deze een width gegeven. Vervolgens heb ik deze gestyled. Deze heb ik toen een opacity: 0 gegeven. Zodat ik de opengeklapte navigatie bar kon gaan coderen. Ik heb dus voor de gesloten- en open versie 2 aparte navigatienarren gemaakt. 
-￼￼
-<img width="250" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/9528ca09-0560-44dd-8716-5e9bb3a30d68"> 
-<img width="240" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/68928ba6-4422-4ec4-85cf-12787aeb6228">
-<img width="215" alt="image" src="https://github.com/wingsvn/fix-the-flow-interactive-website/assets/144009709/84c3cc07-c2f9-450e-93b5-ff4dc07248d3">
-
-Hierna heb ik de aangeboden materie over Javascript gelezen.
+Hierna ben ik door gegaan met de navigatie bar. Hiervoor heb ik de aangeboden materie over Javascript gelezen.
 * QuerySelector: refereert naar een selector (naar het 1e gevonden element in html).
-* AddEventListener: zorgt voor actie na het klikken.
-* Element=QuerySelector + Element.ClassList: de verandering die moet gebeuren.
+* AddEventListener: zorgt voor actie na een event.
+* Element=QuerySelector + Element.ClassList: de verandering die moet gebeuren.  
 
- 
+In eerste instantie wist ik met mijn html en css breakdown nog niet 100% hoe ik dit het best kon aanpakken qua coderen. Ik heb toen nog een javascript breakdown gemaakt van mijn schets. En kon hiermee beter inzien, hoe ik deze interactie kan toepassen in javascript. 
+
+Ik heb een navigatie bar gecodeerd, zoals ik in gedachte had. Deze heb ik een width van 14.5rem gegeven en een margin-left van -14.5rem om hem uitbeeld te laten vallen. In css maak ik een nieuw class aan met margin-left: 0rem. met javascript selecteer ik de toggle en de navigatiebar. Met addEventlistener voeg ik een click event toe, deze koppel ik aan de nieuwe class in css.
+
+``` javascript
+const toggle = document.querySelector('.toggle');
+const nav = document.querySelector('.side-menu');
+const div = document.querySelector('.menu-toggle');
+
+toggle.addEventListener('click', function(){
+
+ nav.classList.toggle('active'),      //hiermee klapt de navigatiebar open
+    div.classList.toggle('active')    //hiermee verschuift de toggle ook mee naar rechts
+    toggle.classList.toggle('active') //hiermee roteert de toggle 180deg, zodat het ook duidelijk is dat het weer inklapbaar is
+    
+```
 
