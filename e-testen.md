@@ -1,1 +1,1 @@
-jelnroi
+Ik heb medestudenten een usertest laten uitvoeren van de interactieve elementen en tijdens het bouwen heb ik mijn website ook doorgaans getest.
